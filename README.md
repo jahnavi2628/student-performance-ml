@@ -36,5 +36,5 @@ To identify key factors influencing student performance and build an interpretab
 - Model interpretability using feature importance
 
 ## Author
-G Jahnavi
+Gosula Jahnavi
 
